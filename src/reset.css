@@ -1,0 +1,59 @@
+.reset-dialog {
+  width: min(560px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: #213442;
+  box-shadow: 0 12px 40px #233e4c33;
+}
+.reset-dialog::backdrop {
+  background: #233e4c66;
+}
+.reset-dialog h2 {
+  margin-bottom: 8px;
+}
+.reset-options {
+  display: grid;
+  gap: 6px;
+}
+.reset-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.reset-option input {
+  margin: 3px 0 0;
+  accent-color: var(--accent);
+}
+.reset-option strong,
+.reset-option small {
+  display: block;
+}
+.reset-option strong {
+  color: #213442;
+  font-size: 13px;
+}
+.reset-option small {
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.reset-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 18px;
+}
+.reset-actions .reset-confirm {
+  background: var(--accent);
+  color: white;
+}
+.reset-actions .reset-confirm:hover {
+  background: #075749;
+}

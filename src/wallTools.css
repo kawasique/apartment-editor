@@ -1,0 +1,75 @@
+.wall-tools {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  overflow: hidden;
+  pointer-events: none;
+}
+.wall-tools__drawing {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+.wall-tools__dimension {
+  stroke: #526978;
+  stroke-width: 1;
+}
+.wall-tools__selected {
+  stroke: #078cc6;
+  stroke-width: 4;
+  stroke-linecap: round;
+  opacity: .8;
+}
+.wall-tools__label {
+  fill: #334c5b;
+  stroke: #f9faf9;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font: 600 11px system-ui, sans-serif;
+}
+.wall-tools__preview {
+  stroke: #00886a;
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+}
+.wall-tools__preview--close {
+  stroke: #00a97e;
+  stroke-dasharray: none;
+}
+.wall-tools__point,
+.wall-tools__close {
+  fill: #00886a;
+  stroke: white;
+  stroke-width: 2;
+}
+.wall-tools__label--preview {
+  fill: #00765b;
+}
+.wall-tools__handle {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #078cc6;
+  box-shadow: 0 1px 5px #174f7160;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: grab;
+}
+.wall-tools__handle:hover,
+.wall-tools__handle:focus-visible {
+  background: #00b6ae;
+  outline: 2px solid #46d9d0;
+  outline-offset: 2px;
+}
+.wall-tools__handle:active {
+  cursor: grabbing;
+}
+.wall-tools [hidden] {
+  display: none;
+}
